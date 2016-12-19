@@ -1,0 +1,125 @@
+[comment]: b39a8c77c3f8c4d28ac75681330368d6a41b694b
+
+[2016-12-18 06:04:46] XhmikosR made changes to /dist/css/bootstrap-rtl.min.css, /dist/css/bootstrap-theme.min.css, /dist/css/bootstrap.min.css, /docs/assets/js/customize.min.js, /docs/dist/css/bootstrap-rtl.min.css, /docs/dist/css/bootstrap-theme.min.css, /docs/dist/css/bootstrap.min.css, /Gruntfile.js:  Simplify tasks a little bit.
+
+
+[comment]: 4db1d69e98c58762a2d849325a8bc82a6d422fb2
+
+[2016-12-18 06:14:52] Chris Rebert made changes to /components.html:  simplify JS snippet slightly
+
+
+[comment]: e5e9d5916ab6e14aff18e5fb2f9e8e1f2eccb5a1
+
+[2016-12-18 14:16:37] liuyl made changes to /less/mixins.less, /less/tables.less:  simplify tables.less
+
+
+[comment]: e4a74607b02f81e8007ac9903da1e6eddd8a5692
+
+[2016-12-18 15:23:17] Mark Otto made changes to /docs/components.html, /docs/templates/pages/components.mustache:  simplify media docs
+
+
+[comment]: 6993fadf7ec217608653ec5c0d4434ad8d8b2eb7
+
+[2016-12-18 15:24:43] Mark Otto made changes to /-f, /.input-mini, /1573, /2931, /3549, /800px, /887, /==, /a.out, /Alert, /Alignment, /and, /because, /belonging, /border-radius, /bower.json, /CHANGELOG.md, /checkboxes, /CNAME, /command_file1.sh, /composer.json, /CONTRIBUTING.md, /convert.cpp, /convert2.cpp, /Creators, /decrement, /default, /dist, /docs, /docs/assets/css/bootstrap.css, /docs/css.html, /docs/templates/pages/css.mustache, /Extra, /fonts, /form, /from, /Gemfile, /Gemfile.lock, /groups, /grunt, /Gruntfile.js, /img, /input, /inputs, /ISSUE_TEMPLATE.md, /jquery.min.js, /js, /large, /less, /less/forms.less, /less/variables.less, /lg, /LICENSE, /Makefile, /needs, /nuget, /out.txt, /out2.txt, /package.js, /package.json, /README.md, /really, /Remove, /resets, /s, /slideEvent, /sm, /small, /src, /temp.sh, /temp.txt, /That, /Those, /Timeout,, /twbs, /U+E033, /U+E044, /U+E046, /U+E104, /U+E109, /U+E123, /U+E136, /U+E139, /U+E142, /U+E146, /undesirably,, /unnecessary, /who, /wiki, /xs, /_config.yml:  Simplify input and input group sizing == 1573 2931 3549 800px 887 Alert Alignment a.out belonging bower.json CHANGELOG.md checkboxes CNAME command_file1.sh composer.json _config.yml CONTRIBUTING.md convert2.cpp convert.cpp Creators decrement default dist docs Extra
+
+
+[comment]: 01b32f472d89e6c4f7e58aa85be7a6ad92a982ec
+
+[2016-12-18 15:59:44] Mark Otto made changes to /component.json, /composer.json, /docs/assets/css/bootstrap-responsive.css, /docs/assets/css/bootstrap.css, /docs/assets/css/docs.css, /docs/assets/css/old_docs.css, /docs/assets/fonts/glyphiconshalflings-regular.eot, /docs/assets/fonts/glyphiconshalflings-regular.otf, /docs/assets/fonts/glyphiconshalflings-regular.svg, /docs/assets/fonts/glyphiconshalflings-regular.ttf, /docs/assets/fonts/glyphiconshalflings-regular.woff, /docs/assets/img/bootstrap-docs-readme.png, /docs/assets/img/example-sites/example-athey-creek.jpg, /docs/assets/img/example-sites/example-breakingnews.jpg, /docs/assets/img/example-sites/example-desk.jpg, /docs/assets/img/example-sites/example-jumpstart-ui.jpg, /docs/assets/img/example-sites/example-karma.jpg, /docs/assets/img/example-sites/example-kippt.jpg, /docs/assets/img/example-sites/example-metrotwit.jpg, /docs/assets/img/example-sites/example-scriptogram.jpg, /docs/assets/img/example-sites/example-soundready.jpg, /docs/assets/img/example-sites/example-twitter-translation-center.jpg, /docs/assets/img/examples/bootstrap-example-carousel.png, /docs/assets/img/examples/bootstrap-example-fluid.jpg, /docs/assets/img/examples/bootstrap-example-fluid.png, /docs/assets/img/examples/bootstrap-example-hero.jpg, /docs/assets/img/examples/bootstrap-example-justified-nav.png, /docs/assets/img/examples/bootstrap-example-marketing-narrow.png, /docs/assets/img/examples/bootstrap-example-marketing.png, /docs/assets/img/examples/bootstrap-example-signin.png, /docs/assets/img/examples/bootstrap-example-starter.jpg, /docs/assets/img/examples/bootstrap-example-starter.png, /docs/assets/img/examples/bootstrap-example-sticky-footer.png, /docs/assets/img/glyphicons-halflings-white.png, /docs/assets/img/glyphicons-halflings.png, /docs/assets/img/less-logo-large.png, /docs/assets/img/responsive-illustrations.png, /docs/assets/js/application.js, /docs/assets/js/bootstrap-affix.js, /docs/assets/js/bootstrap-alert.js, /docs/assets/js/bootstrap-button.js, /docs/assets/js/bootstrap-carousel.js, /docs/assets/js/bootstrap-collapse.js, /docs/assets/js/bootstrap-dropdown.js, /docs/assets/js/bootstrap-modal.js, /docs/assets/js/bootstrap-popover.js, /docs/assets/js/bootstrap-scrollspy.js, /docs/assets/js/bootstrap-tab.js, /docs/assets/js/bootstrap-tooltip.js, /docs/assets/js/bootstrap-transition.js, /docs/assets/js/bootstrap-typeahead.js, /docs/assets/js/bootstrap.js, /docs/assets/js/bootstrap.min.js, /docs/assets/js/google-code-prettify/prettify.css, /docs/assets/js/holder/holder.js, /docs/base-css.html, /docs/components.html, /docs/css.html, /docs/customize.html, /docs/examples/carousel.html, /docs/examples/fluid.html, /docs/examples/hero.html, /docs/examples/justified-nav.html, /docs/examples/marketing-alternate.html, /docs/examples/marketing-narrow.html, /docs/examples/sticky-footer-navbar.html, /docs/examples/sticky-footer.html, /docs/extend.html, /docs/gallery.html, /docs/getting-started.html, /docs/index.html, /docs/javascript.html, /docs/scaffolding.html, /docs/templates/layout.mustache, /docs/templates/pages/base-css.mustache, /docs/templates/pages/components.mustache, /docs/templates/pages/css.mustache, /docs/templates/pages/customize.mustache, /docs/templates/pages/extend.mustache, /docs/templates/pages/gallery.mustache, /docs/templates/pages/getting-started.mustache, /docs/templates/pages/index.mustache, /docs/templates/pages/javascript.mustache, /docs/templates/pages/scaffolding.mustache, /fonts/glyphiconshalflings-regular.eot, /fonts/glyphiconshalflings-regular.otf, /fonts/glyphiconshalflings-regular.svg, /fonts/glyphiconshalflings-regular.ttf, /fonts/glyphiconshalflings-regular.woff, /img/glyphicons-halflings-white.png, /img/glyphicons-halflings.png, /js/bootstrap-affix.js, /js/bootstrap-alert.js, /js/bootstrap-button.js, /js/bootstrap-carousel.js, /js/bootstrap-collapse.js, /js/bootstrap-dropdown.js, /js/bootstrap-modal.js, /js/bootstrap-popover.js, /js/bootstrap-scrollspy.js, /js/bootstrap-tab.js, /js/bootstrap-tooltip.js, /js/bootstrap-transition.js, /js/bootstrap-typeahead.js, /js/tests/unit/bootstrap-carousel.js, /js/tests/unit/bootstrap-tooltip.js, /js/tests/unit/bootstrap-typeahead.js, /less/accordion.less, /less/alerts.less, /less/badges.less, /less/bootstrap.less, /less/breadcrumbs.less, /less/button-groups.less, /less/buttons.less, /less/carousel.less, /less/close.less, /less/code.less, /less/component-animations.less, /less/dropdowns.less, /less/forms.less, /less/glyphicons.less, /less/grid.less, /less/hero-unit.less, /less/jumbotron.less, /less/labels-badges.less, /less/layouts.less, /less/media.less, /less/mixins.less, /less/modals.less, /less/navbar.less, /less/navs.less, /less/normalize.less, /less/pager.less, /less/pagination.less, /less/popovers.less, /less/progress-bars.less, /less/reset.less, /less/responsive-1200px-min.less, /less/responsive-767px-max.less, /less/responsive-768px-979px.less, /less/responsive-navbar.less, /less/responsive-utilities.less, /less/responsive.less, /less/scaffolding.less, /less/sprites.less, /less/tables.less, /less/tests/buttons.html, /less/tests/css-tests.css, /less/tests/css-tests.html, /less/tests/forms-responsive.html, /less/tests/forms.html, /less/tests/grid.html, /less/tests/navbar-fixed-top.html, /less/tests/navbar-static-top.html, /less/tests/navbar.html, /less/thumbnails.less, /less/tooltip.less, /less/type.less, /less/utilities.less, /less/variables.less, /less/wells.less, /Makefile, /package.json, /README.md:  Simplify and bring back the grid mixin for generating spans and offsets
+
+
+[comment]: dc5c6d6be8e46e36aa8a2e1d35f6ed8c8e3cd8cb
+
+[2016-12-18 16:15:22] Mark Otto made changes to /docs/assets/css/bootstrap.css, /docs/css.html, /docs/templates/pages/css.mustache, /less/forms.less, /less/mixins.less:  Simplify form validation states while enabling them to be applied to one field at a time.
+
+
+[comment]: e324a1beb0d07a3b117e92c608daec591f8587de
+
+[2016-12-18 16:26:08] Mark Otto made changes to /less/type.less:  Simplify syntax of nesting with inline lists
+
+
+[comment]: 91bcccd9a83ee8a351069283c80a749caa220080
+
+[2016-12-18 16:38:44] Mark Otto made changes to /docs/assets/css/bootstrap.css, /less/forms.less:  simplify invalid input css
+
+
+[comment]: 3a5b4cc7df5f63b39218fbae75d6604e08f89e2a
+
+[2016-12-18 16:57:39] Jon Stevens made changes to /docs/assets/css/bootstrap-responsive.css, /docs/assets/css/bootstrap.css, /docs/assets/js/bootstrap-transition.js, /docs/assets/js/bootstrap.js, /docs/assets/js/bootstrap.min.js, /docs/components.html, /docs/index.html, /docs/less.html, /docs/templates/pages/components.mustache, /docs/templates/pages/index.mustache, /docs/templates/pages/javascript.mustache, /docs/templates/pages/less.mustache, /js/bootstrap-popover.js, /js/bootstrap-tooltip.js, /js/bootstrap-transition.js, /js/tests/unit/bootstrap-popover.js, /js/tests/unit/bootstrap-tooltip.js, /less/button-groups.less, /less/dropdowns.less, /less/forms.less, /less/mixins.less, /less/navs.less, /less/pagination.less, /less/tests/css-tests.html, /less/variables.less:  simplify code into a single line
+
+
+[comment]: d374fe92e57cc75fa3bc1e664b96ed7f2191c7e0
+
+[2016-12-18 17:06:44] Mark Otto made changes to /.gitignore, /docs/assets/bootstrap.zip, /docs/assets/css/bootstrap-responsive.css, /docs/assets/css/bootstrap.css, /docs/assets/css/docs.css, /docs/assets/ico/apple-touch-icon-144-precomposed.png, /docs/assets/ico/apple-touch-icon-72-precomposed.png, /docs/assets/img/example-sites/kippt.png, /docs/assets/img/glyphicons-halflings-white.png, /docs/assets/img/glyphicons-halflings.png, /docs/assets/js/application.js, /docs/assets/js/bootstrap-alert.js, /docs/assets/js/bootstrap-button.js, /docs/assets/js/bootstrap-carousel.js, /docs/assets/js/bootstrap-collapse.js, /docs/assets/js/bootstrap-dropdown.js, /docs/assets/js/bootstrap-modal.js, /docs/assets/js/bootstrap-popover.js, /docs/assets/js/bootstrap-scrollspy.js, /docs/assets/js/bootstrap-tab.js, /docs/assets/js/bootstrap-tooltip.js, /docs/assets/js/bootstrap-transition.js, /docs/assets/js/bootstrap-typeahead.js, /docs/assets/js/bootstrap.js, /docs/assets/js/bootstrap.min.js, /docs/base-css.html, /docs/components.html, /docs/download.html, /docs/examples.html, /docs/examples/fluid.html, /docs/examples/hero.html, /docs/examples/starter-template.html, /docs/index.html, /docs/javascript.html, /docs/less.html, /docs/scaffolding.html, /docs/templates/layout.mustache, /docs/templates/pages/base-css.mustache, /docs/templates/pages/components.mustache, /docs/templates/pages/download.mustache, /docs/templates/pages/index.mustache, /docs/templates/pages/javascript.mustache, /docs/templates/pages/less.mustache, /docs/templates/pages/scaffolding.mustache, /docs/upgrading.html, /img/glyphicons-halflings-white.png, /img/glyphicons-halflings.png, /js/.jshintrc, /js/bootstrap-alert.js, /js/bootstrap-button.js, /js/bootstrap-carousel.js, /js/bootstrap-collapse.js, /js/bootstrap-dropdown.js, /js/bootstrap-modal.js, /js/bootstrap-popover.js, /js/bootstrap-scrollspy.js, /js/bootstrap-tab.js, /js/bootstrap-tooltip.js, /js/bootstrap-transition.js, /js/bootstrap-typeahead.js, /js/README.md, /js/tests/index.html, /js/tests/unit/bootstrap-alert.js, /js/tests/unit/bootstrap-carousel.js, /js/tests/unit/bootstrap-collapse.js, /js/tests/unit/bootstrap-dropdown.js, /js/tests/unit/bootstrap-modal.js, /js/tests/unit/bootstrap-tab.js, /js/tests/unit/bootstrap-tooltip.js, /js/tests/unit/bootstrap-transition.js, /js/tests/unit/bootstrap-typeahead.js, /less/badges.less, /less/bootstrap.less, /less/button-groups.less, /less/buttons.less, /less/close.less, /less/dropdowns.less, /less/forms.less, /less/labels-badges.less, /less/labels.less, /less/mixins.less, /less/modals.less, /less/navbar.less, /less/navs.less, /less/progress-bars.less, /less/reset.less, /less/responsive-1200px-min.less, /less/responsive-767px-max.less, /less/responsive-768px-979px.less, /less/responsive-navbar.less, /less/responsive-utilities.less, /less/responsive.less, /less/sprites.less, /less/tables.less, /less/tests/css-tests.css, /less/tests/css-tests.html, /less/thumbnails.less, /less/type.less, /less/variables.less, /Makefile, /README.md:  simplify the left margin for offset grid columns
+
+
+[comment]: 2a6894d834c0866e2bbd3d7aa7d824b4355e61f7
+
+[2016-12-18 17:07:04] Jacob Thornton made changes to /docs/assets/bootstrap.zip, /docs/assets/css/bootstrap.css, /docs/javascript.html, /docs/templates/pages/javascript.mustache, /less/forms.less, /Makefile:  simplify make - move zipping to gh-pages only
+
+
+[comment]: 422d04cb2b59ced380c2fa6dcb637dab70a916a3
+
+[2016-12-18 17:10:20] Jacob Thornton made changes to /docs/assets/bootstrap.zip, /docs/assets/js/bootstrap-transition.js, /js/bootstrap-transition.js:  simplify transition plugin a little
+
+
+[comment]: 58cb7c631dddca72f5ea87f73b3a59b4c2ec312c
+
+[2016-12-18 17:15:43] Mark Otto made changes to /docs/assets/bootstrap.zip, /docs/assets/css/bootstrap.css, /less/forms.less:  simplify code for input-prepend/append in inline and search forms
+
+
+[comment]: 95a3cd87325fcd475478557e6c79a7e84865e56f
+
+[2016-12-18 17:16:30] Mark Otto made changes to /docs/assets/bootstrap.zip, /docs/components.html, /docs/templates/pages/components.mustache:  simplify notes around using button dropdowns
+
+
+[comment]: 9ebc6b4c9700610fbc83173c95f5464999f83bff
+
+[2016-12-18 17:16:49] Mark Otto made changes to /docs/assets/bootstrap.zip, /docs/components.html, /docs/templates/pages/components.mustache:  simplify buttons docs section by changing a buttons to button elements
+
+
+[comment]: af8261af93c061f9bcc54bd948bd4652bd887c66
+
+[2016-12-18 17:19:04] Mark Otto made changes to /.gitignore, /docs/assets/bootstrap.zip, /docs/assets/css/bootstrap-responsive.css, /docs/assets/css/bootstrap.css, /docs/assets/css/docs.css, /docs/assets/ico/bootstrap-apple-114x114.png, /docs/assets/ico/bootstrap-apple-57x57.png, /docs/assets/ico/bootstrap-apple-72x72.png, /docs/assets/ico/favicon.ico, /docs/assets/img/bird.png, /docs/assets/img/bootstrap-mdo-sfmoma-01.jpg, /docs/assets/img/bootstrap-mdo-sfmoma-02.jpg, /docs/assets/img/bootstrap-mdo-sfmoma-03.jpg, /docs/assets/img/browsers.png, /docs/assets/img/example-diagram-01.png, /docs/assets/img/example-diagram-02.png, /docs/assets/img/example-diagram-03.png, /docs/assets/img/example-sites/bartop.png, /docs/assets/img/example-sites/fleetio.png, /docs/assets/img/example-sites/jshint.png, /docs/assets/img/example-sites/kippt.png, /docs/assets/img/example-sites/railwayjs.png, /docs/assets/img/example-sites/totalwireframe.png, /docs/assets/img/examples/bootstrap-example-fluid.jpg, /docs/assets/img/examples/bootstrap-example-hero.jpg, /docs/assets/img/examples/bootstrap-example-starter.jpg, /docs/assets/img/github-16px.png, /docs/assets/img/glyphicons-halflings-white.png, /docs/assets/img/glyphicons-halflings.png, /docs/assets/img/glyphicons/glyphicons_009_magic.png, /docs/assets/img/glyphicons/glyphicons_042_group.png, /docs/assets/img/glyphicons/glyphicons_079_podium.png, /docs/assets/img/glyphicons/glyphicons_082_roundabout.png, /docs/assets/img/glyphicons/glyphicons_155_show_thumbnails.png, /docs/assets/img/glyphicons/glyphicons_163_iphone.png, /docs/assets/img/glyphicons/glyphicons_214_resize_small.png, /docs/assets/img/glyphicons/glyphicons_266_book_open.png, /docs/assets/img/grid-18px-masked.png, /docs/assets/img/icon-css3.png, /docs/assets/img/icon-github.png, /docs/assets/img/icon-html5.png, /docs/assets/img/icon-twitter.png, /docs/assets/img/less-logo-large.png, /docs/assets/img/less-small.png, /docs/assets/img/responsive-illustrations.png, /docs/assets/js/application.js, /docs/assets/js/bootstrap-alert.js, /docs/assets/js/bootstrap-button.js, /docs/assets/js/bootstrap-carousel.js, /docs/assets/js/bootstrap-collapse.js, /docs/assets/js/bootstrap-dropdown.js, /docs/assets/js/bootstrap-modal.js, /docs/assets/js/bootstrap-popover.js, /docs/assets/js/bootstrap-scrollspy.js, /docs/assets/js/bootstrap-tab.js, /docs/assets/js/bootstrap-tooltip.js, /docs/assets/js/bootstrap-transition.js, /docs/assets/js/bootstrap-typeahead.js, /docs/assets/js/google-code-prettify/prettify.css, /docs/assets/js/google-code-prettify/prettify.js, /docs/assets/js/jquery.js, /docs/assets/js/README.md, /docs/base-css.html, /docs/build/index.js, /docs/build/node_modules/.bin/hulk, /docs/build/node_modules/hogan.js/.gitmodules, /docs/build/node_modules/hogan.js/.git_ignore, /docs/build/node_modules/hogan.js/bin/hulk, /docs/build/node_modules/hogan.js/lib/compiler.js, /docs/build/node_modules/hogan.js/lib/hogan.js, /docs/build/node_modules/hogan.js/lib/template.js, /docs/build/node_modules/hogan.js/LICENSE, /docs/build/node_modules/hogan.js/Makefile, /docs/build/node_modules/hogan.js/package.json, /docs/build/node_modules/hogan.js/README.md, /docs/build/node_modules/hogan.js/test/html/list.html, /docs/build/node_modules/hogan.js/test/index.html, /docs/build/node_modules/hogan.js/test/index.js, /docs/build/node_modules/hogan.js/test/mustache.js, /docs/build/node_modules/hogan.js/test/spec.js, /docs/build/node_modules/hogan.js/test/spec/Changes, /docs/build/node_modules/hogan.js/test/spec/Rakefile, /docs/build/node_modules/hogan.js/test/spec/README.md, /docs/build/node_modules/hogan.js/test/spec/specs/comments.json, /docs/build/node_modules/hogan.js/test/spec/specs/comments.yml, /docs/build/node_modules/hogan.js/test/spec/specs/delimiters.json, /docs/build/node_modules/hogan.js/test/spec/specs/delimiters.yml, /docs/build/node_modules/hogan.js/test/spec/specs/interpolation.json, /docs/build/node_modules/hogan.js/test/spec/specs/interpolation.yml, /docs/build/node_modules/hogan.js/test/spec/specs/inverted.json, /docs/build/node_modules/hogan.js/test/spec/specs/inverted.yml, /docs/build/node_modules/hogan.js/test/spec/specs/partials.json, /docs/build/node_modules/hogan.js/test/spec/specs/partials.yml, /docs/build/node_modules/hogan.js/test/spec/specs/sections.json, /docs/build/node_modules/hogan.js/test/spec/specs/sections.yml, /docs/build/node_modules/hogan.js/test/spec/specs/~lambdas.json, /docs/build/node_modules/hogan.js/test/spec/specs/~lambdas.yml, /docs/build/node_modules/hogan.js/test/spec/TESTING.md, /docs/build/node_modules/hogan.js/test/templates/list.mustache, /docs/build/node_modules/hogan.js/tools/release.js, /docs/build/node_modules/hogan.js/tools/web_templates.js, /docs/build/node_modules/hogan.js/web/1.0.0/hogan.js, /docs/build/node_modules/hogan.js/web/1.0.0/hogan.min.js, /docs/build/node_modules/hogan.js/web/builds/1.0.0/hogan.js, /docs/build/node_modules/hogan.js/web/builds/1.0.0/hogan.min.js, /docs/build/node_modules/hogan.js/web/builds/1.0.3/hogan.js, /docs/build/node_modules/hogan.js/web/builds/1.0.3/hogan.min.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.amd.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.common.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.min.amd.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.min.common.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.min.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.min.mustache.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/hogan-1.0.5.mustache.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/template-1.0.5.js, /docs/build/node_modules/hogan.js/web/builds/1.0.5/template-1.0.5.min.js, /docs/build/node_modules/hogan.js/web/favicon.ico, /docs/build/node_modules/hogan.js/web/images/logo.png, /docs/build/node_modules/hogan.js/web/images/noise.png, /docs/build/node_modules/hogan.js/web/images/small-hogan-icon.png, /docs/build/node_modules/hogan.js/web/images/stripes.png, /docs/build/node_modules/hogan.js/web/index.html.mustache, /docs/build/node_modules/hogan.js/web/stylesheets/layout.css, /docs/build/node_modules/hogan.js/web/stylesheets/skeleton.css, /docs/build/node_modules/hogan.js/wrappers/amd.js.mustache, /docs/build/node_modules/hogan.js/wrappers/common.js.mustache, /docs/build/node_modules/hogan.js/wrappers/js.mustache, /docs/build/node_modules/hogan.js/wrappers/mustache.js.mustache, /docs/build/package.json, /docs/components.html, /docs/download.html, /docs/examples.html, /docs/examples/fluid.html, /docs/examples/hero.html, /docs/examples/starter-template.html, /docs/index.html, /docs/javascript.html, /docs/less.html, /docs/scaffolding.html, /docs/templates/layout.mustache, /docs/templates/pages/base-css.mustache, /docs/templates/pages/components.mustache, /docs/templates/pages/download.mustache, /docs/templates/pages/examples.mustache, /docs/templates/pages/index.mustache, /docs/templates/pages/javascript.mustache, /docs/templates/pages/less.mustache, /docs/templates/pages/scaffolding.mustache, /docs/templates/pages/upgrading.mustache, /docs/upgrading.html, /fluid.html, /hero.html, /img/glyphicons-halflings-white.png, /img/glyphicons-halflings.png, /js/bootstrap-alert.js, /js/bootstrap-button.js, /js/bootstrap-carousel.js, /js/bootstrap-collapse.js, /js/bootstrap-dropdown.js, /js/bootstrap-modal.js, /js/bootstrap-popover.js, /js/bootstrap-scrollspy.js, /js/bootstrap-tab.js, /js/bootstrap-tooltip.js, /js/bootstrap-transition.js, /js/bootstrap-typeahead.js, /js/README.md, /js/tests/index.html, /js/tests/unit/bootstrap-alert.js, /js/tests/unit/bootstrap-button.js, /js/tests/unit/bootstrap-collapse.js, /js/tests/unit/bootstrap-dropdown.js, /js/tests/unit/bootstrap-modal.js, /js/tests/unit/bootstrap-popover.js, /js/tests/unit/bootstrap-scrollspy.js, /js/tests/unit/bootstrap-tab.js, /js/tests/unit/bootstrap-tooltip.js, /js/tests/unit/bootstrap-transition.js, /js/tests/unit/bootstrap-typeahead.js, /js/tests/vendor/jquery.js, /js/tests/vendor/qunit.css, /js/tests/vendor/qunit.js, /less/accordion.less, /less/alerts.less, /less/badges.less, /less/bootstrap.less, /less/breadcrumbs.less, /less/button-groups.less, /less/buttons.less, /less/carousel.less, /less/close.less, /less/code.less, /less/component-animations.less, /less/dropdowns.less, /less/forms.less, /less/grid.less, /less/hero-unit.less, /less/labels.less, /less/layouts.less, /less/mixins.less, /less/modals.less, /less/navbar.less, /less/navs.less, /less/pager.less, /less/pagination.less, /less/popovers.less, /less/progress-bars.less, /less/reset.less, /less/responsive.less, /less/scaffolding.less, /less/sprites.less, /less/tables.less, /less/thumbnails.less, /less/tooltip.less, /less/type.less, /less/utilities.less, /less/variables.less, /less/wells.less, /LICENSE, /Makefile, /README.md, /starter-template.html:  simplify selector for .modal-form per
+
+
+[comment]: 16d12396d0f1f352280ae195ac60a15e7e95d666
+
+[2016-12-18 17:21:55] Mark Otto made changes to /docs/assets/bootstrap.zip, /docs/assets/css/bootstrap.css, /docs/assets/js/bootstrap-button.js, /docs/templates/pages/javascript.mustache, /js/bootstrap-button.js, /js/tests/unit/bootstrap-button.js, /less/dropdowns.less, /less/navbar.less:  simplify text color in navbar by placing the color on global .navbar component
+
+
+[comment]: 15d3a4797f3435d1531804369df87fa4e574b874
+
+[2016-12-18 19:30:09] Jacob Thornton made changes to /.gitignore, /docs/assets/css/bootstrap-responsive.css, /docs/assets/css/bootstrap.css, /less/bootstrap.less, /Makefile:  simplify build process more - remove really annoying date.
+
+
+[comment]: a25f0cce95bc538f3aa19e9edf17ac3a353e334e
+
+[2016-12-18 19:31:38] Jacob Thornton made changes to /README.md:  simplify readme
+
+
+[comment]: 15d3a4797f3435d1531804369df87fa4e574b874
+
+[2016-12-18 19:30:09] Jacob Thornton made changes to /.gitignore, /docs/assets/css/bootstrap-responsive.css, /docs/assets/css/bootstrap.css, /less/bootstrap.less, /Makefile:  simplify build process more - remove really annoying date.
+
+
+[comment]: 15d3a4797f3435d1531804369df87fa4e574b874
+
+[2016-12-18 19:30:09] Jacob Thornton made changes to /.gitignore, /docs/assets/css/bootstrap-responsive.css, /docs/assets/css/bootstrap.css, /less/bootstrap.less, /Makefile:  simplify build process more - remove really annoying date.
+
+
+[comment]: a25f0cce95bc538f3aa19e9edf17ac3a353e334e
+
+[2016-12-18 19:31:38] Jacob Thornton made changes to /README.md:  simplify readme
+
+
+[comment]: a25f0cce95bc538f3aa19e9edf17ac3a353e334e
+
+[2016-12-18 19:31:38] Jacob Thornton made changes to /README.md:  simplify readme
+
+
+[comment]: 1fc4491cd6f18809468dfc73ce5e55ac87352d1d
+
+[2016-12-18 20:58:15] Jacob Thornton made changes to /bootstrap-1.0.0.css, /bootstrap-1.0.0.min.css, /docs/assets/css/docs.css, /docs/assets/js/application.js, /docs/index.html, /lib/forms.less, /lib/patterns.less, /lib/preboot.less, /lib/scaffolding.less:  simplify drop down logic - fix color of search hover ie
+
+
